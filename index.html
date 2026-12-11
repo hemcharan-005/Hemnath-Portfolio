@@ -3,28 +3,66 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Task Manager</title>
+  <title>My Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="app">
-    <h1>Task Manager</h1>
-    <p class="subtitle">Practice DOM manipulation and <code>localStorage</code></p>
 
-    <form id="task-form">
-      <input
-        id="task-input"
-        type="text"
-        placeholder="Add a learning task..."
-        required
-      >
-      <button type="submit">Add</button>
-    </form>
+  <!-- Navigation Bar -->
+  <header>
+    <nav>
+      <h1>Your Name</h1>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" type="button" aria-label="Toggle dark mode">Dark Mode</button>
+    </nav>
+  </header>
+  <!-- Hero / About Section -->
+    <section id="about">
+      <h2>Hi, I'm Hemnath</h2>
+      <p>I am an aspiring frontend developer learning HTML, CSS, JavaScript, and React.</p>
+      <a href="#projects" class="btn">View My Projects</a>
+    </section>
 
-    <p id="task-count">0 tasks remaining</p>
-    <ul id="task-list"></ul>
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="filter-buttons">
+        <button class="filter-btn active" type="button" data-filter="all">All</button>
+        <button class="filter-btn" type="button" data-filter="html-css">HTML &amp; CSS</button>
+        <button class="filter-btn" type="button" data-filter="js">JavaScript</button>
+      </div>
+      <div class="projects-grid">
+        <article data-category="html-css">
+          <h3>Project 1: Personal Portfolio</h3>
+          <p>Built from scratch using semantic HTML and CSS while learning web development.</p>
+        </article>
+        <article data-category="js">
+          <h3><a href="./task-manager/">Project 2: Task Manager</a></h3>
+          <p>Upcoming interactive app to practice JavaScript DOM manipulation and local storage.</p>
+          href="./task-manager/"
+        </article>
+        <article data-category="js">
+          <h3>Project 3: Weather Dashboard</h3>
+          <p>Planned app to practice fetching live weather data from a public API.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p>Email: hemnathlakshmipathy@gmail.com</p>
+    </section>
   </main>
 
-  <script src="app.js"></script>
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Your Name</p>
+  </footer>
+<script src="script.js"></script>
 </body>
 </html>
